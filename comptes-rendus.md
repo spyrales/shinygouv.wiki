@@ -4,10 +4,31 @@
 
 ### Tour de table : 
 
-Cervan, Diane, Sébastien, Margot, Murielle côté ThinkR
-Juliette Engelaere
-Mikael Truchon
-Jean-Daniel Lomenede
+- Cervan, Diane, Sébastien, Margot, Murielle côté ThinkR
+- Juliette Engelaere
+- Mikael Truchon
+- Jean-Daniel Lomenede
+
+## Objectifs du projet
+
+- Mise en place d'un package R permettant d'implémenter le Design System de l'État dans les applications Shiny
+
+## Besoins / Succès
+
+- Eviter d'avoir des fonctions spécifiques pour ne pas gêner le passage d'un template à un autre si possible
+
+- Le package doit être maintenable par les utilisateurs et peut être mis à jour rapidement s'il y a des mises à jour des fichiers css/js/polices/images du côté Design System de l'Etat
+
+- Avoir la possibilité de suivre le développement pour comprendre comment sont construites les fonctions
+    - 75% le produit est utilisable et bien documenté
+        - Documenter avec le lien vers le Design System
+    - 25% Les traces écrites au cours du développement sont compréhensibles: messages de commit, MR
+
+- Respect des workflow du guide pratique PROPRE
+
+- Est-ce qu'il faut que le package soit plus orienté pour les utilisateurs (=dev shiny) ?
+    - Ou orienté pour que les mainteneurs puissent mettre à jour rapidement ?
+
 
 ## le Design System - la commande
 
@@ -36,21 +57,6 @@ Jean-Daniel Lomenede
 - preneur d'un retour n'importe quand (à l'écrit ou à l'oral)
 
 
-## Besoins / Succès
-
-- Eviter d'avoir des fonctions spécifiques pour ne pas gêner le passage d'un template à un autre si possible
-
-- Le package doit être maintenable par les utilisateurs et peut être mis à jour rapidement s'il y a des mises à jour des fichiers css/js/polices/images du côté Design System de l'Etat
-
-- Avoir la possibilité de suivre le développement pour comprendre comment sont construites les fonctions
-    - 75% le produit est utilisable et bien documenté
-        - Documenter avec le lien vers le Design System
-    - 25% Les traces écrites au cours du développement sont compréhensibles: messages de commit, MR
-
-- Respect des workflow du guide pratique PROPRE
-
-- Est-ce qu'il faut que le package soit plus orienté pour les utilisateurs (=dev shiny) ?
-    - Ou orienté pour que les mainteneurs puissent mettre à jour rapidement ?
 
 ## Observation "terrain" - faire l'inventaire
 
