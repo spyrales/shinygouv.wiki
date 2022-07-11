@@ -6,7 +6,8 @@
 
 ## Définir les rôles des personnes intéressées
 
-- [ ] Liste des rôles et actions sur la phase de lancement
+- [x] Liste des rôles et actions sur la phase de lancement
+    + ThinkR développe sur 18 jours. Les personnes intéressées participent à la validation des livraisons
 - [ ] Luste des rôles et actions après livraison
 
 ## Observation "terrain" - faire l'inventaire
