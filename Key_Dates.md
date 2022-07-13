@@ -43,6 +43,12 @@
 
 ## Développement
 
+> Pour contribuer à la validation d'un ticket relatif à l'implémentation d'une nouvelle fonctionnalité, il s'agira principalement de donner votre avis sur 3 questions, en fonction de votre niveau de pratique de R :  
+
+- :un: le résultat graphique est-il esthétiquement satisfaisant et [conforme au dfsr](https://gouvfr.atlassian.net/wiki/spaces/DB/pages/217251916/l+ments+d+interface) ?
+- :deux: l'usage de la fonction est-il relativement intuitif et à tous le moins suffisamment documenté ?
+- :trois: la maintenance ultérieure de la fonction semble-t-elle jouable ?
+
 - [ ] Prioriser les composantes les plus courantes par lesquelles commencer
 - [ ] Définir de nouveau Milestones de développement
 
