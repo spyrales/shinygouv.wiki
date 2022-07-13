@@ -8,7 +8,7 @@
 
 - [x] Liste des rôles et actions sur la phase de lancement
     + ThinkR développe sur 18 jours. Les personnes intéressées participent à la validation des livraisons
-- [ ] Luste des rôles et actions après livraison
+- [ ] Liste des rôles et actions après livraison: https://github.com/spyrales/shinygouv/issues/3
 
 ## Observation "terrain" - faire l'inventaire
 
