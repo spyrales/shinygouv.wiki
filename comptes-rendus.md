@@ -1,3 +1,24 @@
+# 2022-07-18 - Informations complémentaires
+
+## [documentation] Quelle(s) langue(s) utiliser pour la documentation ? 
+
+> https://github.com/spyrales/shinygouv/issues/15
+
+- Rapports d'exploration (présentés en vignettes) : 🇫🇷 
+- Vignettes utilisateurs: les vignettes qui expliquent comment utiliser les fonctions du package 🇫🇷 
+- Contenu du Readme 🇫🇷 
+- Documentation {roxygen2} des fonctions 🇫🇷 
+- Messages de commit (de préférence en anglais, par habitude chez nous) 🇫🇷 
+- Description des tests unitaires (de préférence en anglais) 🇫🇷 
+- Code of Conduct: template par défaut de {usethis} en anglais déjà présent comme pour {gouvdown} 🇬🇧 
+- Contributing: template par défaut de {usethis} en anglais peut être ajouté comme pour {gouvdown} 🇬🇧 
+
+## [documentation] Quelle licence utiliser ?
+
+Pour le moment, nous avons choisi de mettre la même licence que pour {gouvdown}: https://github.com/spyrales/shinygouv/blob/main/LICENSE  
+Mais il faudra peut être vérifier au fur et à mesure sa compatibilité avec les licences des packages qu'on va utiliser ?
+https://joinup.ec.europa.eu/collection/eupl/solution/joinup-licensing-assistant/jla-find-and-compare-software-licenses
+
 # 2022-07-18 - shinygouv - Lancement des travaux chez ThinkR
 
 Présents :
