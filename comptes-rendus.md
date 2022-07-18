@@ -15,6 +15,8 @@
 
 ## [documentation] Quelle licence utiliser ?
 
+> https://github.com/spyrales/shinygouv/issues/13
+
 Pour le moment, nous avons choisi de mettre la même licence que pour {gouvdown}: https://github.com/spyrales/shinygouv/blob/main/LICENSE  
 Mais il faudra peut être vérifier au fur et à mesure sa compatibilité avec les licences des packages qu'on va utiliser ?
 https://joinup.ec.europa.eu/collection/eupl/solution/joinup-licensing-assistant/jla-find-and-compare-software-licenses
