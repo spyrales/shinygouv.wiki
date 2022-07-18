@@ -1,3 +1,50 @@
+# 2022-07-18 - shinygouv - Lancement des travaux chez ThinkR
+
+Présents :
+
+- Murielle
+- Cervan
+- Sébastien
+- Margot
+
+## Travaux prévus pour la semaine
+
+Murielle et Cervan ont des issues qui leur sont assignées sur le dépôt GitLab : https://github.com/spyrales/shinygouv
+
+- Faire un état des lieux de l’existant, même si Juliette a déjà attaqué le travail : Quelles sont les composantes les + utilisées ? -> Murielle, 1/2 journée
+
+- Faire un état des lieux de où sont les fichiers web sources et comment les récupérer lors des mises à jour -> Cervan, 1/2 journée
+
+Murielle et Cervan vont devoir travailler ensemble sur certains points, notamment choisir 2 composants à prendre en exemple (1 facile à utiliser / 1 plus compliqué) -> mimer comment cela se mettrait en place avec `{bslib}`, et avec `{charpente}`
+
+Cette semaine va surtout être dédiée à la création de rapports.
+
+A la fin de la semaine, Juliette doit avoir les billes pour choisir la voie qui sera empruntée : `{bslib}` ou `{charpente}`.
+
+C’est cette décision qui va impacter la suite des travaux.
+
+## Méthode de dev
+
+Il s'agit d'un projet open-source. Donc il faut se mettre dans les mêmes conditions que les futurs utilisateurs.
+
+Pas de `{renv}`, on développe en local sur des systèmes différents.
+
+- Cervan développe sur Linux
+- Murielle développe sur Windows
+- Margot pourra essayer de temps en temps sur Mac
+
+On fait attention aux dépendances. Moins il y aura de dépendances, moins l'utilisation future du package risque de poser problèmes sur des versions de R différentes, des OS différents, etc.
+
+On se fixe une version minimale de `{shiny}` : `1.6.0`
+
+## Méhode de gestion de projet
+
+Sébastien et Margot se relaient pour gérer le projet :
+
+- Déplacer les tickets dans le kanban : https://github.com/spyrales/shinygouv/projects/1
+- Faire les Weekly en début de semaine et envoyer le mail à Juliette
+- Planifier les travaux
+
 # 2022-07-07 - shinygouv - Kick Off
 
 ## Ordre du jour
