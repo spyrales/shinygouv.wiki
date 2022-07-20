@@ -61,6 +61,7 @@
 - [ ] Créer des functions qui permettent de transformer l'app "moyenne" en app avec le DSFR
 - [ ] Les deux apps pourront cohabiter dans un {brochure} pour la démo sur shinyapps.io
 - [ ] Commencer l'écriture des composants selon la liste des composantes les plus utilisées: https://github.com/spyrales/shinygouv/issues/22
+- [ ] Créer un tableau de correspondance entre les fonctions {shiny} habituellement utilisées et les fonctions de {shinygouv}
 
 ### Les composants à traiter
 Qui fait quoi et comment ?
