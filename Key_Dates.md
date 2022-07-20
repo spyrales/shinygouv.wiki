@@ -4,8 +4,8 @@
 
 - [x] *7 juillet 2022* - Présentation générale du cas d'étude
 - [x] *7 juillet 2022* - Validation du cahier des charges complet
-- [ ] *8 juillet 2022* - Réception de toutes les données demandées
-    - [ ] Liste des applications Shiny déployées
+- [x] *8 juillet 2022* - Réception de toutes les données demandées
+    - [x] Liste des applications Shiny déployées
     - [ ] Identifiants de déploiement shinyapps.io
 - [ ] 0.5j - *12 juillet 2022* - https://github.com/spyrales/shinygouv/issues/2
 
@@ -19,27 +19,32 @@
 
 => Milestone: https://github.com/spyrales/shinygouv/milestone/1
 
-- [ ] 0.5j - Récupération et exploration d'une liste d'applications Shiny déjà développées 
+- [x] 0.5j - Récupération et exploration d'une liste d'applications Shiny déjà développées 
 - [ ] 0.5j - consacré aux retours sur le package {shiny.dsfr} *(après exploration des processus de mise à jour)*
-- [ ] *19 juillet 2022* - Rédaction d'un rapport / vignette sur l'existant
-- [ ] *août 2022* - Rédaction d'un rapport / vignette sur {shiny.dsfr}
+- [x] *19 juillet 2022* - Rédaction d'un rapport / vignette sur l'existant
+- [x] *août 2022* - Rédaction d'un rapport / vignette sur {shiny.dsfr}
 
 ## Connaissance des sources du Design System de l'Etat (DSE) - Milestone 2
 
 => Milestone: https://github.com/spyrales/shinygouv/milestone/3
 
-- [ ] 0.5j - Définir où sont les fichiers web sources et comment les récupérer lors des mises à jour
-- [ ] 0.5j - Indiquer les ponts possibles entre les composants du Design System et les composants Shiny courants avec un tableau comparatif et des niveaux de complexité
-- [ ] *19 juillet 2022* - Rédaction d'un rapport / vignette sur le DSE
+- [x] 0.5j - Définir où sont les fichiers web sources et comment les récupérer lors des mises à jour
+- [x] 0.5j - Indiquer les ponts possibles entre les composants du Design System et les composants Shiny courants avec un tableau comparatif et des niveaux de complexité
+- [x] *19 juillet 2022* - Rédaction d'un rapport / vignette sur le DSE
 
 ## Exploration du processus de mise à jour - Milestone 3
 
 => Milestone: [Exploration du processus de mise à jour](https://github.com/spyrales/shinygouv/milestone/4)
 
-- [ ] 1j - Lister les avantages/inconvénients sur 2 composantes de complexité différentes (avec ou sans JS) dans une app Shiny sans DSE des deux méthodes envisagées de développement (sans développement ou presque)
-   - [ ] Update du CSS fourni pour {bslib} et impact sur l'application sur une Shiny simple sans DSE, sachant Observation Terrain
-   - [ ] Fonctions spécifiques avec {charpente} et impact sur l'application sur une Shiny simple sans DSE, sachant Observation Terrain
-- [ ] Rédaction d'un rapport / vignette sur les avantages/inconvénients et décision par les commanditaires
+- [x] 1j - Lister les avantages/inconvénients sur 2 composantes de complexité différentes (avec ou sans JS) dans une app Shiny sans DSE des deux méthodes envisagées de développement (sans développement ou presque)
+   - [x] Update du CSS fourni pour {bslib} et impact sur l'application sur une Shiny simple sans DSE, sachant Observation Terrain
+   - [x] Fonctions spécifiques avec {charpente} et impact sur l'application sur une Shiny simple sans DSE, sachant Observation Terrain
+- [x] Rédaction d'un rapport / vignette sur les avantages/inconvénients et décision par les commanditaires
+
+## Contribuer au développement
+
+- [ ] Indiquer comment suivre l'évolution du DSFR et des composants {shiny} (changelog)
+- [ ] Indiquer comment créer de nouveaux composants 
 
 ## Développement
 
