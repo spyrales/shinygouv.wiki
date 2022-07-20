@@ -1,3 +1,21 @@
+# 2022-07-20 - Point ThinkR
+
+Nous avons rédigé les rapports pour aider à choisir la méthode de développement.  
+Juliette étant très rapide à la validation, elle est déjà approuvé notre recommandation, à savoir une solution hybride entre le sur-mesure complet et les fonctionnalités existantes de {shiny}: la proposition D de la vignette: https://spyrales.github.io/shinygouv/articles/recommandation-pour-l-implementation-de-dsfr.html
+
+## Pour la suite
+
+La reprise est le 8 août.
+
+Nous allons : 
+
+- Réaliser les retours sur le package {shiny.dsfr} et voir si on pourrait éventuellement récupérer des composants
+- Créer une application Shiny en mode {shinipsum} représentant une app "moyenne" de ce qui se fait actuellement et qui sera notre point de départ pour notre documentation et nos tests
+- Créer des functions qui permettent de transformer l'app "moyenne" en app avec le DSFR
+- Les deux apps pourront cohabiter dans un {brochure} pour la démo sur shinyapps.io
+- Commencer l'écriture des composants selon la liste des composantes les plus utilisées: https://github.com/spyrales/shinygouv/issues/22
+
+
 # 2022-07-18 - Informations complémentaires
 
 ## [documentation] Quelle(s) langue(s) utiliser pour la documentation ? 
