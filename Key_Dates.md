@@ -57,6 +57,24 @@
 - [ ] Prioriser les composantes les plus courantes par lesquelles commencer
 - [ ] Définir de nouveau Milestones de développement
 
+### Les composants à traiter
+Qui fait quoi et comment ?
+
+- actionButton
+- selectInput
+- sliderInput
+- radioButtons
+- checkboxGroupInput
+- numericInput
+- checkBoxinput
+- fileInput
+- dateRangeInput
+- showModal(modalDialog)
+- pickerInput
+- radioGroupButtons
+- materailSwitch
+- withSpinner
+
 ## Déployer l'app de démo
 
 => Milestone: https://github.com/spyrales/shinygouv/milestone/2
