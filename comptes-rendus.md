@@ -1,6 +1,6 @@
 # 2022-07-20 - Point ThinkR
 
-Nous avons rédigé les rapports pour aider à choisir la méthode de développement.  
+Nous avons rédigé les rapports pour aider à choisir la méthode de développement. Ce sont les articles (vignettes) du site web {pkgdown} du projet: https://spyrales.github.io/shinygouv/index.html  
 Juliette étant très rapide à la validation, elle est déjà approuvé notre recommandation, à savoir une solution hybride entre le sur-mesure complet et les fonctionnalités existantes de {shiny}: la proposition D de la vignette: https://spyrales.github.io/shinygouv/articles/recommandation-pour-l-implementation-de-dsfr.html
 
 ## Pour la suite
