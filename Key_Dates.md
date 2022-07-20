@@ -57,6 +57,11 @@
 - [ ] Prioriser les composantes les plus courantes par lesquelles commencer
 - [ ] Définir de nouveau Milestones de développement
 
+- [ ] Créer une application Shiny en mode {shinipsum} représentant une app "moyenne" de ce qui se fait actuellement et qui sera notre point de départ pour notre documentation et nos tests
+- [ ] Créer des functions qui permettent de transformer l'app "moyenne" en app avec le DSFR
+- [ ] Les deux apps pourront cohabiter dans un {brochure} pour la démo sur shinyapps.io
+- [ ] Commencer l'écriture des composants selon la liste des composantes les plus utilisées: https://github.com/spyrales/shinygouv/issues/22
+
 ### Les composants à traiter
 Qui fait quoi et comment ?
 
