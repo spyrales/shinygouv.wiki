@@ -43,7 +43,7 @@
 
 ## Contribuer au développement
 
-- [ ] Indiquer comment suivre l'évolution du DSFR et des composants {shiny} (changelog)
+- [ ] Indiquer comment suivre l'évolution du DSFR et des composants {shiny} (changelog): https://github.com/spyrales/shinygouv/issues/19
 - [ ] Indiquer comment créer de nouveaux composants 
 
 ## Développement
