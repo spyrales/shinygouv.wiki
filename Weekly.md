@@ -15,6 +15,7 @@
 - [CI] déployer automatiquement l'application: [issue 18](https://github.com/spyrales/shinygouv/issues/18) - @jengelaere
 - [Documentation] Completer les tests unitaires et la procédure: [issue 50](https://github.com/spyrales/shinygouv/issues/50) - @jengelaere
 - [paramètres] Paramètres supplémentaires pour `radioButton_dsfr()`: [issue 53](https://github.com/spyrales/shinygouv/issues/53) - @jengelaere
+- [Documentation] Rédiger le guide de creation d'une nouvelle app shiny dsfr: [issue 36](https://github.com/spyrales/shinygouv/issues/36) - @jengelaere
 - [CI] deploy ne passe plus à cause xfun: [issue 38 (closed)](https://github.com/spyrales/shinygouv/issues/38) - Not assigned
 - [CI] Problème avec gert sur windows: [issue 25 (closed)](https://github.com/spyrales/shinygouv/issues/25) - @Cervangirard
 - [dev] Checklist mise en place: [issue 2 (closed)](https://github.com/spyrales/shinygouv/issues/2) - @statnmap
@@ -46,12 +47,12 @@
 - [CI] déployer automatiquement l'application: [issue 18](https://github.com/spyrales/shinygouv/issues/18) - @jengelaere
 - [Documentation] Completer les tests unitaires et la procédure: [issue 50](https://github.com/spyrales/shinygouv/issues/50) - @jengelaere
 - [paramètres] Paramètres supplémentaires pour `radioButton_dsfr()`: [issue 53](https://github.com/spyrales/shinygouv/issues/53) - @jengelaere
+- [Documentation] Rédiger le guide de creation d'une nouvelle app shiny dsfr: [issue 36](https://github.com/spyrales/shinygouv/issues/36) - @jengelaere
 
 
 4 - :spiral_notepad: In progress
 
 - [composant] Implémentation de `checkBoxInput()`: [issue 42](https://github.com/spyrales/shinygouv/issues/42) - @jdlom
-- [Documentation] Rédiger le guide de creation d'une nouvelle app shiny dsfr: [issue 36](https://github.com/spyrales/shinygouv/issues/36) - @MurielleDelmotte
 - [composant] Implémentation de updateradioButtons_dsfr: [issue 45](https://github.com/spyrales/shinygouv/issues/45) - @MurielleDelmotte
 
 
@@ -66,7 +67,7 @@
 - [doc] Mettre à jour le README du developpeur: [issue 39](https://github.com/spyrales/shinygouv/issues/39) - @jengelaere
 - [CI] deploy ne passe plus à cause xfun: [issue 38 (closed)](https://github.com/spyrales/shinygouv/issues/38) - Not assigned
 - [layout] implementer la fonction navbarPage: [issue 37](https://github.com/spyrales/shinygouv/issues/37) - Not assigned
-- [Documentation] Rédiger le guide de creation d'une nouvelle app shiny dsfr: [issue 36](https://github.com/spyrales/shinygouv/issues/36) - @MurielleDelmotte
+- [Documentation] Rédiger le guide de creation d'une nouvelle app shiny dsfr: [issue 36](https://github.com/spyrales/shinygouv/issues/36) - @jengelaere
 - [composant] implémentation du header: [issue 35](https://github.com/spyrales/shinygouv/issues/35) - @jengelaere
 - [Documentation] Rédiger le guide de transformation d'un app shiny vers une app shiny dsfr: [issue 33](https://github.com/spyrales/shinygouv/issues/33) - @jengelaere
 - [meta] Priorisation des développements: [issue 31](https://github.com/spyrales/shinygouv/issues/31) - Not assigned
