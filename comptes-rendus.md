@@ -1,3 +1,17 @@
+# 2022-09-07 - Livraison - Retours
+
+- L'implémentation des composantes du DSFR pour {shiny} nécessite une base technique importante.
+- Il a été décidé que la prestation ThinkR devait se concentrer sur la rédaction de guides permettant à d'autres dev de prendre le relai
+- Il y a un peu de nettoyage à réaliser dans le package pour rendre la doc développeurs plus visible, mais il y a déjà une base solide de documentation utilisateurs et développeurs
+- L'utilisation du template {fusen} rend l'implémentation plus facile pour l'ajout d'une nouvelle composante
+
+## La suite
+
+- Dans un premier temps, Juliette et Jean-Daniel remettent en forme les guides de développement
+- Puis, création du composant `selectInput()` et finalisation du composant `checkboxInput()`
+- Retour des développements sur `navbarPage()` et ses spécificités
+
+
 # 2022-07-20 - Point ThinkR
 
 Nous avons rédigé les rapports pour aider à choisir la méthode de développement. Ce sont les articles (vignettes) du site web {pkgdown} du projet: https://spyrales.github.io/shinygouv/index.html  
