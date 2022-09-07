@@ -11,6 +11,10 @@
 - Puis, création du composant `selectInput()` et finalisation du composant `checkboxInput()`
 - Retour des développements sur `navbarPage()` et ses spécificités
 
+## Deliverables
+
+[deliverables.zip](https://github.com/spyrales/shinygouv/files/9507308/deliverables.zip)
+
 
 # 2022-07-20 - Point ThinkR
 
