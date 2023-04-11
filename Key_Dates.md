@@ -72,23 +72,31 @@
 - [ ] Commencer l'écriture des composants selon la liste des composantes les plus utilisées: https://github.com/spyrales/shinygouv/issues/22
 - [ ] Créer un tableau de correspondance entre les fonctions {shiny} habituellement utilisées et les fonctions de {shinygouv}
 
-## 🟣 Les composants à traiter
+## 🟣 Les composants à traiter - VersionDsfr: 1.7.2
 
-### 🟣 UI
+### ✅ UI
 - [x] fluidPage
-- [ ] tabPanel
-- [ ] navbarPage
 
-### 🟣 UI et interactions server
+### 🟣 Inputs-Outputs - Part 1
 
 - [x] actionButton
 - [x] header
-- [ ] selectInput
-- [ ] numericInput
 - [x] radioButtons
-- [ ] radioGroupButtons
 - [ ] checkBoxinput https://github.com/spyrales/shinygouv/pull/55
 - [ ] checkboxGroupInput https://github.com/spyrales/shinygouv/pull/55
+
+## Les composants à traiter - VersionDsfr: X.X.X
+
+### UI - Part 2
+
+- [ ] tabPanel
+- [ ] navbarPage
+
+### Inputs-Outputs - Part 2
+
+- [ ] selectInput
+- [ ] numericInput
+- [ ] radioGroupButtons
 - [ ] pickerInput
 - [ ] sliderInput
 - [ ] dateRangeInput
@@ -97,7 +105,6 @@
 - [ ] materailSwitch
 - [ ] fileInput
 - [ ] materailSwitch
-
 
 ## ✅ Déployer l'app de démo
 
