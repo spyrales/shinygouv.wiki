@@ -85,6 +85,11 @@
 - [ ] checkBoxinput https://github.com/spyrales/shinygouv/pull/55
 - [ ] checkboxGroupInput https://github.com/spyrales/shinygouv/pull/55
 
+## Mise à jour des composants existants avec la nouvelle version du DSFR
+
+- [ ] Suivre la procédure de mise à jour du DSFR
+- [ ] Mettre à jour les composantes existantes si nécessaire
+
 ## Les composants à traiter - VersionDsfr: X.X.X
 
 ### UI - Part 2
