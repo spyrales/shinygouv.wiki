@@ -1,4 +1,13 @@
-## Key dates
+# Emoji Legend
+
+* ✅ Done
+* ⚠️ We faced a problem, and took more time than estimated
+* ⏳ Number of days estimated for a section
+* 🟣 We are on it at the moment
+* 🔴 You decided that we will not realise it
+* ⏸️ You decided it is not mandatory, but nice if we have time
+
+# Key dates
 
 ## Mise en place du projet sur GitHub
 
@@ -9,22 +18,22 @@
     - [ ] Identifiants de déploiement shinyapps.io
 - [ ] 0.5j - *12 juillet 2022* - https://github.com/spyrales/shinygouv/issues/2
 
-## Définir les rôles des personnes intéressées
+## ⚠️ Définir les rôles des personnes intéressées
 
 - [x] Liste des rôles et actions sur la phase de lancement
     + ThinkR développe sur 18 jours. Les personnes intéressées participent à la validation des livraisons
 - [ ] Liste des rôles et actions après livraison: https://github.com/spyrales/shinygouv/issues/3
 
-## Observation "terrain" - faire l'inventaire - Milestone 1
+## ✅ Observation "terrain" - faire l'inventaire - Milestone 1
 
 => Milestone: https://github.com/spyrales/shinygouv/milestone/1
 
 - [x] 0.5j - Récupération et exploration d'une liste d'applications Shiny déjà développées 
-- [ ] 0.5j - consacré aux retours sur le package {shiny.dsfr} *(après exploration des processus de mise à jour)*
+- [x] 0.5j - consacré aux retours sur le package {shiny.dsfr} *(après exploration des processus de mise à jour)*
 - [x] *19 juillet 2022* - Rédaction d'un rapport / vignette sur l'existant
 - [x] *août 2022* - Rédaction d'un rapport / vignette sur {shiny.dsfr}
 
-## Connaissance des sources du Design System de l'Etat (DSE) - Milestone 2
+## ✅ Connaissance des sources du Design System de l'Etat (DSE) - Milestone 2
 
 => Milestone: https://github.com/spyrales/shinygouv/milestone/3
 
@@ -32,7 +41,7 @@
 - [x] 0.5j - Indiquer les ponts possibles entre les composants du Design System et les composants Shiny courants avec un tableau comparatif et des niveaux de complexité
 - [x] *19 juillet 2022* - Rédaction d'un rapport / vignette sur le DSE
 
-## Exploration du processus de mise à jour - Milestone 3
+## ✅ Exploration du processus de mise à jour - Milestone 3
 
 => Milestone: [Exploration du processus de mise à jour](https://github.com/spyrales/shinygouv/milestone/4)
 
@@ -41,10 +50,10 @@
    - [x] Fonctions spécifiques avec {charpente} et impact sur l'application sur une Shiny simple sans DSE, sachant Observation Terrain
 - [x] Rédaction d'un rapport / vignette sur les avantages/inconvénients et décision par les commanditaires
 
-## Contribuer au développement
+## ✅ Contribuer au développement
 
-- [ ] Indiquer comment suivre l'évolution du DSFR et des composants {shiny} (changelog): https://github.com/spyrales/shinygouv/issues/19
-- [ ] Indiquer comment créer de nouveaux composants 
+- [x] Indiquer comment suivre l'évolution du DSFR et des composants {shiny} (changelog): https://github.com/spyrales/shinygouv/issues/19
+- [x] Indiquer comment créer de nouveaux composants 
 
 ## Développement
 
@@ -63,34 +72,43 @@
 - [ ] Commencer l'écriture des composants selon la liste des composantes les plus utilisées: https://github.com/spyrales/shinygouv/issues/22
 - [ ] Créer un tableau de correspondance entre les fonctions {shiny} habituellement utilisées et les fonctions de {shinygouv}
 
-### Les composants à traiter
-Qui fait quoi et comment ?
+## 🟣 Les composants à traiter
 
-- actionButton
-- selectInput
-- sliderInput
-- radioButtons
-- checkboxGroupInput
-- numericInput
-- checkBoxinput
-- fileInput
-- dateRangeInput
-- showModal(modalDialog)
-- pickerInput
-- radioGroupButtons
-- materailSwitch
-- withSpinner
+### 🟣 UI
+- [x] fluidPage
+- [ ] tabPanel
+- [ ] navbarPage
 
-## Déployer l'app de démo
+### 🟣 UI et interactions server
+
+- [x] actionButton
+- [x] header
+- [ ] selectInput
+- [ ] numericInput
+- [x] radioButtons
+- [ ] radioGroupButtons
+- [ ] checkBoxinput https://github.com/spyrales/shinygouv/pull/55
+- [ ] checkboxGroupInput https://github.com/spyrales/shinygouv/pull/55
+- [ ] pickerInput
+- [ ] sliderInput
+- [ ] dateRangeInput
+- [ ] showModal(modalDialog)
+- [ ] withSpinner
+- [ ] materailSwitch
+- [ ] fileInput
+- [ ] materailSwitch
+
+
+## ✅ Déployer l'app de démo
 
 => Milestone: https://github.com/spyrales/shinygouv/milestone/2
 
-- [ ] Déploiement de l'application de démonstration avec composantes sur shinyapps.io
+- [x] Déploiement de l'application de démonstration avec composantes sur shinyapps.io
 
-## [optionnel] theme ggplot2 de {gouvdown} reactif à {bslib}
+## ⏸️ [optionnel] theme ggplot2 de {gouvdown} reactif à {bslib}
 
-## [optionnel] Shinydashboard
+## ⏸️ [optionnel] Shinydashboard
 
-## Livraisons
+## 🟣 Livraisons
 
 - [ ] Livraison de la documentation et des documents (gitdown, testdown, pkgdown)
