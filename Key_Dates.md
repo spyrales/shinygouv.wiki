@@ -104,7 +104,7 @@
 - [ ] withSpinner
 - [ ] materailSwitch
 - [ ] fileInput
-- [ ] materailSwitch
+- [ ] materialSwitch
 
 ## ✅ Déployer l'app de démo
 
