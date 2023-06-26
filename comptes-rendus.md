@@ -1,3 +1,183 @@
+# 2023-06-26 Kick off 06-2023
+
+## Les présents
+
+- Juliette
+- Daniel
+- Colin 
+- Murielle
+- Cervan
+- Yohann
+- Diane
+
+## Les enjeux
+
+Juliette, peux-tu nous présenter le contexte avec tes mots en 2 minutes chrono ? (attention Colin veille au grain)
+
+CS de l'époque: 
+- surtout sur la méthode des composants et être autonome
+
+accélerer le dev du package pour le design system
+
+
+## Les prérequis 
+
+- Valider l'accès à shinygouv pour l'équipe ThinkR (notamment Colin et Yohann) :ok: 
+    - ColinFay
+    - ymansiaux
+
+- Valider la disponibilité de Juliette pendant la période de développement :ok:
+
+Role de Daniel : 
+- Utilisateur final de {shinygouv}
+
+## Les critères de succés
+
+### Court terme
+
+1. problème d'encodage : passer des accents doit être possible
+2. 15 composants sont implémentés 
+3. usage soit simple et documenté
+4. restructurer la documentation pour l'onboarding de dev
+
+### Moyen terme
+
+- Utilisable sur le projet de la drieat
+- Le nombre d'applications augmentent
+- Un onboarding de dev facilité
+    - des exercices pendant l'été pour un retour en septembre
+
+### Long terme
+
+- Présentation en Meetup
+- Présentation aux Rencontres R 2024 ou 2025 ? 
+- une présentation au réseau 10 % ? 
+- une présentation à uRos ? 
+
+## Tour du repo
+
+- Issues : https://github.com/spyrales/shinygouv/issues
+- PR : https://github.com/spyrales/shinygouv/pulls 
+
+À traiter : https://github.com/spyrales/shinygouv/pull/55 
+
+Regarder la PR de Juliette de 14h à 14h30
+
+## Point inputs 
+
+=> Note : tous les inputs doivent avoir leur contrepartie update
+
+- tabPanel()*
+- navbarPage()*
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/navigation-principale/ 
+
+=> Partie Liens directs, menu déroulant en Nice to Have
+
+- checkboxInput()*
+- checkboxGroupInput()*
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/case-a-cocher 
+
+=> Vérifier dans shiny comment est l'agencement des checkboxs
+
+- selectInput()*
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/liste-deroulante
+
+- shinyWidgets::pickerInput()*
+
+Pas dans le DSFR, et pas sûr de saisir ce qu'on peut apporter de plus par rapport au natif ? https://shinyapps.dreamrs.fr/shinyWidgets/ 
+
+=> Nice to Have, pickerInput avec le DSFR
+=> Pourquoi il y a une étoile, où est-ce dans la maquette de l'observatoire ?
+
+- shinyWidgets::radioGroupButtons()*
+
+https://shinyapps.dreamrs.fr/shinyWidgets/ 
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/groupe-de-boutons/ 
+
+=> Regarder dans la maquette Observatoire les boutons exacts dont on a besoin
+
+- showModal()*
+- modalDialog()*
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/modale/
+
+- shinyWidgets::materialSwitch()*
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/interrupteur 
+
+=> À noter que le switch de l'observatoire n'est pas un on/off mais un choix entre deux valeurs
+
+- numericInput()
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/champ-de-saisie
+
+- sliderInput()
+
+Pas dans le DSFR
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range 
+
+- dateRangeInput()
+
+Pas dans le DSFR
+
+=> Coller à celui de shiny, voir https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/champ-de-saisie 
+
+- fileInput()
+
+https://www.systeme-de-design.gouv.fr/elements-d-interface/composants/ajout-de-fichier
+
+- shinycssloaders::withSpinner()*
+
+Pas dans le DSFR
+
+=> Spinner simple avec les couleurs de la charte
+
+## Priorisation des tâches
+
+Suggestion : 
+
+1. Mettre le repo au propre
+
+2. MàJ de la version du dsfr
+
+3. Bug sur l'encodage
+
+## Dates clés
+
+- kickoff le lundi 2023-06-26
+- Point de mi course vendredi matin à 09h15. 
+- Livraison de version 1.0.0 le 2023-07-06, l'après midi de 16h à 17h. 
+
+## Validation du mode de collaboration:
+
+- Slack publique (@jengelaere)
+- Utilisation de la salle de Juliette si besoin (https://webconf.numerique.gouv.fr/salleJuliette5244)
+- Fonctionnement sur le repo : 
+  - Juliette valide quelques PR vers main, certaines en codedev avec Cervan 
+  - Juliette/Daniel valident les tickets 
+
+## Valider le mode de livraison 
+
+- Déploiement en continu via GitHub Action ? 
+
+- Quelle politique de numéro de version ?
+  - Version du dsfr est dans DESCRIPTION
+  - Quand on déploie dans production en fin de mission, on passe à 1.0.0
+  - Entre temps, dès qu'on merge dans main, augmenter version patch
+    - Prochaine personne qui merge dans main passe à 0.0.2 
+
+## Développement chez ThinkR
+
+- Quelle plateforme ?
+    - en local, pour la pérennité du package
+
+=> Pas de soucis de versions de R 
+
 # 2022-09-07 - Livraison - Retours
 
 - L'implémentation des composantes du DSFR pour {shiny} nécessite une base technique importante.
